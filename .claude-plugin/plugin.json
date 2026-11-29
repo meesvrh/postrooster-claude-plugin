@@ -1,0 +1,25 @@
+{
+  "name": "postrooster",
+  "displayName": "Postrooster",
+  "version": "1.0.0",
+  "description": "Write, plan and publish your social media posts from a chat with Claude: drafts, schedules, your board and your queue in Postrooster, for all your connected accounts.",
+  "author": {
+    "name": "Postrooster",
+    "email": "info@postrooster.com",
+    "url": "https://postrooster.com"
+  },
+  "homepage": "https://postrooster.com/integrations/claude",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "scheduling",
+    "content calendar",
+    "posting",
+    "marketing"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://postrooster.com/integrations/claude",
+  "supportUrl": "https://postrooster.com/support",
+  "privacyPolicyUrl": "https://postrooster.com/legal/privacy",
+  "termsOfServiceUrl": "https://postrooster.com/legal/terms"
+}
